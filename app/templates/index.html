@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Website Scraper</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌐 Universal Website Scraper</h1>
+            <p>Enter a URL to scrape and extract structured content</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <form id="scrapeForm">
+                    <div class="input-group">
+                        <label for="urlInput">Website URL:</label>
+                        <input 
+                            type="url" 
+                            id="urlInput" 
+                            placeholder="https://example.com" 
+                            required
+                        >
+                        <button type="submit" id="scrapeBtn">
+                            <span id="btnText">Scrape Website</span>
+                            <div id="loadingSpinner" class="spinner" style="display: none;"></div>
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="status" class="status" style="display: none;"></div>
+
+            <div id="results" class="results" style="display: none;">
+                <div class="results-header">
+                    <h2>Scraping Results</h2>
+                    <button id="downloadBtn" class="download-btn">📥 Download JSON</button>
+                </div>
+
+                <div id="metaInfo" class="meta-info"></div>
+
+                <div id="sections" class="sections"></div>
+
+                <div id="interactions" class="interactions"></div>
+
+                <div id="errors" class="errors"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
